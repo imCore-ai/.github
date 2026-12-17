@@ -1,4 +1,4 @@
-<h1 align="center"><a href="https://imcore.ai/core-studio.html">Core Studio</a> launches 30 November 2026</h1>
+<h1 align="center"><a href="https://imcore.ai/core-studio.html">Core Studio</a>: AI filmmaking software</h1>
 
 <p align="center">
   <b><a href="https://imcore.ai/core-studio.html">A complete film studio, anywhere you are.</a></b><br>
@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://imcore.ai/core-studio.html"><b>→ Reserve your account now and get DOUBLE credits</b></a>
+  <a href="https://imcore.ai/core-studio.html"><b>→ Explore Core Studio</b></a>
 </p>
 
 <p align="center">
@@ -79,7 +79,7 @@ one project, powered by [**24 agents**, each with a professional craft](https://
 - **[24 agents, every craft.](https://imcore.ai/core-studio.html#agents)** Each agent carries the knowledge of people who have actually done the job.
 
 <p align="center">
-  <a href="https://imcore.ai/core-studio.html"><b>Launching 30 November 2026 — reserve your account for DOUBLE credits →</b></a>
+  <a href="https://imcore.ai/core-studio.html"><b>Core Studio is live. See what it does →</b></a>
 </p>
 
 ---
